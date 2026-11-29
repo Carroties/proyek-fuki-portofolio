@@ -170,6 +170,7 @@ button {
   flex-direction: column;
   padding-left: 16px;
   gap: 16px;
+  padding-bottom: 10px;
 
   .education-title {
 
