@@ -147,8 +147,8 @@ button {
   flex-direction: column;
   padding-left: 16px;
   padding-bottom: 10px;
-  background: yellow;
   margin: 10px;
+  background: yellow;
   border: 2px black solid;
 
   .project-title {
@@ -158,6 +158,37 @@ button {
     img {
       width: 400px;
       padding-right: 16px;
+      border: 2px black solid
+      
+    }
+  }
+}
+
+/* === Education === */
+.education {
+  display: flex;
+  flex-direction: column;
+  padding-left: 16px;
+  gap: 16px;
+
+  .education-title {
+
+  }
+
+  .education-description {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    p {
+      font-weight: bold;
+    }
+
+    img {
+      height: 100px;
+      width: 100px;
+      border: 2px solid black;
+      background: white;
     }
   }
 }
