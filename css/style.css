@@ -1,13 +1,15 @@
+/* === Base === */
 body {
   background: lightgreen;
 }
 
 button {
-    background: none;
-    border: none;
-    font-weight: bold;
-  }
+  background: none;
+  border: none;
+  font-weight: bold;
+}
 
+/* === Shared Section Cards === */
 .navbar,
 .profile,
 .education {
@@ -18,6 +20,7 @@ button {
   padding-left: 16px;
 }
 
+/* === Navbar === */
 .navbar {
   padding: 5px;
   gap: 2vw;
@@ -33,11 +36,10 @@ button {
   }
 }
 
+/* === Profile === */
 .profile {
   padding: 10px;
   gap: 2rem;
-
-
 
   .profile-photo {
     height: 200px;
@@ -53,11 +55,13 @@ button {
       transform: scale(2);
     }
   }
+
   .profile-description {
     .profile-description-title {
       h1 {
         margin: 0 0 0px;
       }
+
       h5 {
         margin: 0 0 10px;
       }
@@ -86,6 +90,7 @@ button {
   }
 }
 
+/* === Tech Stack === */
 .tech_stack {
   display: flex;
   flex-direction: column;
@@ -127,6 +132,7 @@ button {
   }
 }
 
+/* === Experience === */
 .experience {
   background: yellow;
   margin: 10px;
@@ -135,6 +141,7 @@ button {
   padding-left: 16px;
 }
 
+/* === Projects === */
 .project {
   display: flex;
   flex-direction: column;
@@ -155,6 +162,7 @@ button {
   }
 }
 
+/* === Utilities & Links === */
 .flex {
   display: flex;
   gap: 10px;
@@ -162,6 +170,7 @@ button {
 }
 
 #cv a,
+a,
 .profile-description-paragraph a {
   text-decoration: none;
   color: black;
@@ -171,11 +180,11 @@ button {
   color: lightgreen;
 }
 
+/* === Responsive === */
 @media (width < 480px) {
   .profile {
     flex-direction: column;
-      flex-wrap: wrap;
-
+    flex-wrap: wrap;
 
     .profile-photo {
       margin: 0 auto;
@@ -193,13 +202,11 @@ button {
       }
     }
 
-    
-
     .tech_stack {
       .tech_stack-logo {
         flex-direction: column;
         max-width: fit-content;
       }
     }
-  }  
+  }
 }
