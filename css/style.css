@@ -212,6 +212,16 @@ a,
   color: lightgreen;
 }
 
+body.dark-mode {
+  background: #1a1a2e;
+  color: gray;
+
+  body.dark-mode .navbar,
+  body.dark-mode .profile {
+    background: #16213e;
+  }
+}
+
 /* === Responsive === */
 @media (width < 480px) {
   .profile {
